@@ -1,6 +1,6 @@
 module github.com/npillmayer/tree
 
-go 1.25.6
+go 1.27.4
 
 require github.com/npillmayer/schuko v0.2.0-alpha.3
 
